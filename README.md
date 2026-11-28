@@ -22,3 +22,5 @@
   `create <foldername> pr`
 - For help or for more commands, use: \
   `create --help`
+
+_Last worked on in August 2020._
